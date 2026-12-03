@@ -90,3 +90,18 @@ function render() {
   emptyMessage.hidden = list.length > 0;
   renderStats(list);
 }
+
+// ---------- Controls ----------
+courseSelect.addEventListener(&quot;change&quot;, () =&gt; {
+view.course = courseSelect.value;
+render();
+});
+sortSelect.addEventListener(&quot;change&quot;, () =&gt; {
+view.sort = sortSelect.value;
+render();
+});
+// ===== TASK 5: form code goes below this line =====
+
+// ===== TASK 6: storage and data tools go below this line =====
+
+render();
