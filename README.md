@@ -10,3 +10,5 @@ Built for CIT331 Web Technologies, Lab 5.
 HTML5, CSS3 and JavaScript. No frameworks.
 ## Author
 Rahim Nawaz, Roll No. 0017
+
+Live site: https://YOUR-USERNAME.github.io/cit331-lab5-marks-tracker/
