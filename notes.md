@@ -27,4 +27,18 @@ ans: Use ?? by default when assigning fallback values to numbers, strings, or bo
 ans.because the official JSON specification strictly requires double quotes (") for all property names and string values—single quotes (') are invalid JSON syntax
 
 5. localStorage can only keep text. How do JSON.stringify and JSON.parse solve this?
-ans:JSON.stringify() converts JavaScript objects or arrays into a JSON text string so localStorage can save them, and JSON.parse() converts that stored text back into usable JavaScript objects or arrays when retrieved
+ans:JSON.stringify() converts JavaScript objects or arrays into a JSON text string so localStorage can save them, and JSON.parse() converts that stored text back into usable JavaScript objects or arrays when retrieved.
+
+## Bug log (Task 7)
+| # | Symptom (what I saw) | Cause | Fix |
+|---|----------------------|-------|-----|
+| 1 | ... | ... | ... |
+| 2 | ... | ... | ... |
+| 3 | ... | ... | ... |
+| 4 | ... | ... | ... |
+| 5 | ... | ... | ... |
+| 6 | ... | ... | ... |
+| 7 | ... | ... | ... |
+| 8 | ... | ... | ... |
+| 9 | ... | ... | ... |
+| 10 | ... | ... | ... |
