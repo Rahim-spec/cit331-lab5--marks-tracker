@@ -41,3 +41,18 @@ function validateRecord(data) {
   }
   return errors;
 }
+
+// ---------- Console Tests ----------
+console.log("Test 1 (valid lowercase):", rules.course("cit331"));
+console.log("Test 2 (4 digits):", rules.course("CIT3315"));
+console.log("Test 3 (zero total):", rules.total("0"));
+console.log(
+  "Test 4 (obtained > total):",
+  validateRecord({
+    course: "CIT331",
+    type: "Quiz",
+    obtained: "12",
+    total: "10",
+    date: "2026-01-01",
+  })
+);
